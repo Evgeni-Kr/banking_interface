@@ -1,0 +1,11 @@
+.acc2{
+    background: linear-gradient(to bottom right,#00aa45,#008f3a);
+}
+.acc3{
+    background:linear-gradient(to bottom right,#9d33f6,#9326ec);
+}
+.my_accounts{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}

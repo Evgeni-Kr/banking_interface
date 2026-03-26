@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+
 }
 
 svg {
@@ -10,13 +11,18 @@ svg {
     display: block;
 }
 
-nav {
-    display: grid;
+nav.menu {
+    position: fixed; /* вместо absolute */
+    top: 0;
+    left: 0;
     height: 100vh;
+    width: 300px;
+    display: grid;
     grid-template-rows: 15% 65% 20%;
     border-right: 1px solid #e0e0e0;
+    background-color: white;
+    z-index: 100;
 }
-
 img.logo {
     width: 90px;
     height: 90px;
@@ -116,4 +122,13 @@ footer {
 .footer_menu a {
     padding-left: 10px;
     padding-right: 10px;
+}
+@media (max-width: 768px) {
+    nav.menu {
+        position: absolute;
+        width: 80vw;
+    }
+    .homePage {
+        margin-left: 0;
+    }
 }

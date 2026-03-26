@@ -1,0 +1,84 @@
+section.income {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.income_expense {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transition: transform 0.2s ease;
+}
+
+.income_expense:hover {
+    transform: translateY(-3px);
+}
+
+.income_header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.target {
+    color: #8b8b8b;
+    font-size: 14px;
+}
+
+.amount {
+    font-size: 28px;
+    font-weight: 600;
+    color: #111;
+}
+
+.type {
+    font-size: 16px;
+    color: #555;
+}
+div.svg-container{}
+.homePage {
+    margin-left: 300px; /* отступ от меню */
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* расстояние между секциями */
+    background-color: #f5f7fb;
+    min-height: 100vh;
+    width: 100%;
+}
+.homePage h3 {
+    font-size: 28px;
+    font-weight: 500;
+    color: #333;
+}
+
+.homePage h4 {
+    font-size: 18px;
+    color: #555;
+}
+
+.page_type {
+    font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .homePage {
+        margin-left: 250px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav.menu {
+        position: absolute;
+        width: 80vw;
+    }
+    .homePage {
+        margin-left: 0;
+        padding: 15px;
+    }
+}

@@ -1,0 +1,27 @@
+.total_balance{
+    background: #1851e3;
+    border-radius: 20px;
+    padding: 25px;
+    color: white;
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.totalBalance {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:18px;
+    opacity:0.9;
+}
+.total_sum{
+    font-size: 36px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+.description{
+    opacity:0.8;
+}
+.page_type{
+    color: oklch(0.446 0.03 256.802);
+    font-weight: normal;
+}

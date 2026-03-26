@@ -1,14 +1,15 @@
 
-import './App.css';
-import './components/Menu'
-import Menu from "./components/Menu";
-function App() {
-  return (
-      <body className={"body"}>
-        <Menu/>
+    import './App.css';
+    import './components/Menu'
+    import Menu from "./components/Menu";
+    import Home from "./components/Home"
+    function App() {
+      return (
+          <div id={"program-component"}>
+            <Menu/>
+            <Home/>
+          </div>
+      );
+    }
 
-      </body>
-  );
-}
-
-export default App;
+    export default App;
