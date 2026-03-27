@@ -3,13 +3,13 @@ import "../assets/styles/home/income.css"
 import "../assets/styles/home/accounts.css"
 import "../assets/styles/home/transactions.css"
 import "../App.css"
+import {TransactionHistory} from "./Transaction";
 import AppIcon, { getIconMeta, ChangeInIncome } from "../components/AppIcon";
 
 export default function Home() {
     return (
         <div className={"homePage"}>
             <h3>Добро пожаловать!</h3>
-            <br/>
             <h4><strong className={"page_type"}>Обзор ваших финансов</strong></h4>
             <section className={"balance"}>
                 <Balance
@@ -87,6 +87,6 @@ function Income({type, amount }) {
 function Transactions(){
 
     return(
-        <div className={"transactions"}></div>
+       <TransactionHistory max={5}/>
     )
 }

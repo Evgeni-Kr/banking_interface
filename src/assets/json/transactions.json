@@ -1,0 +1,52 @@
+{
+  "content": [
+    {
+      "id": 10234,
+      "type": "TRANSFER",
+      "status": "SUCCESS",
+      "amount": 250.75,
+      "currency": "EUR",
+      "description": "Перевод другу",
+      "fromAccountId": 501,
+      "toAccountId": 777,
+      "createdAt": "2026-03-26T18:22:41Z",
+      "updatedAt": "2026-03-26T18:22:45Z"
+    },
+    {
+      "id": 10235,
+      "type": "DEPOSIT",
+      "status": "SUCCESS",
+      "amount": 1000.00,
+      "currency": "EUR",
+      "description": "Пополнение с карты",
+      "fromAccountId": null,
+      "toAccountId": 501,
+      "createdAt": "2026-03-25T09:10:12Z",
+      "updatedAt": "2026-03-25T09:10:13Z"
+    },
+    {
+      "id": 10236,
+      "type": "WITHDRAWAL",
+      "status": "PENDING",
+      "amount": 120.00,
+      "currency": "EUR",
+      "description": "Снятие в банкомате",
+      "fromAccountId": 501,
+      "toAccountId": null,
+      "createdAt": "2026-03-27T08:01:02Z",
+      "updatedAt": "2026-03-27T08:01:02Z"
+    },
+    {
+      "id": 10237,
+      "type": "TRANSFER",
+      "status": "FAILED",
+      "amount": 75.50,
+      "currency": "USD",
+      "description": "Оплата сервиса",
+      "fromAccountId": 501,
+      "toAccountId": 888,
+      "createdAt": "2026-03-24T14:33:11Z",
+      "updatedAt": "2026-03-24T14:33:18Z"
+    }
+  ]
+}

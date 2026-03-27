@@ -4,18 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="Создано боковое меню для переключения между страницами">
-      <change afterPath="$PROJECT_DIR$/src/assets/json/svg.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/styles/home/accounts.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/styles/home/balance.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/styles/home/income.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/styles/home/transactions.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/components/AppIcon.jsx" afterDir="false" />
+    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="Составлена структура главной страницы. Так же добавлены стили.">
+      <change afterPath="$PROJECT_DIR$/src/assets/json/transactionType.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/styles/transaction/transaction.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/App.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/assets/styles/menu.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/styles/menu.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/json/transactions.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/json/transactions.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/components/Home.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Home.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Transaction.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Transaction.jsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -124,15 +119,37 @@
       <workItem from="1774258114334" duration="347000" />
       <workItem from="1774258709175" duration="1540000" />
       <workItem from="1774423664555" duration="3500000" />
-      <workItem from="1774526312869" duration="12341000" />
+      <workItem from="1774526312869" duration="12907000" />
+      <workItem from="1774595439814" duration="3871000" />
     </task>
+    <task id="LOCAL-00001" summary="Составлена структура главной страницы. Так же добавлены стили.">
+      <option name="closed" value="true" />
+      <created>1774541391949</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774541391949</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Создано боковое меню для переключения между страницами" />
-    <option name="LAST_COMMIT_MESSAGE" value="Создано боковое меню для переключения между страницами" />
+    <MESSAGE value="Составлена структура главной страницы. Так же добавлены стили." />
+    <option name="LAST_COMMIT_MESSAGE" value="Составлена структура главной страницы. Так же добавлены стили." />
   </component>
 </project>
