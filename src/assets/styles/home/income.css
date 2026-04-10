@@ -40,45 +40,4 @@ section.income {
     color: #555;
 }
 div.svg-container{}
-.homePage {
-    margin-left: 300px; /* отступ от меню */
-    padding: 30px 40px;
-    display: flex;
-    flex-direction: column;
-    gap: 30px; /* расстояние между секциями */
-    background-color: #f5f7fb;
-    min-height: 100vh;
-    width: 100%;
-}
-.homePage h3 {
-    font-size: 28px;
-    font-weight: 500;
-    color: #333;
-}
 
-.homePage h4 {
-    font-size: 18px;
-    color: #555;
-}
-
-.page_type {
-    font-weight: 600;
-}
-
-@media (max-width: 1024px) {
-    .homePage {
-        margin-left: 250px;
-        padding: 20px;
-    }
-}
-
-@media (max-width: 768px) {
-    nav.menu {
-        position: absolute;
-        width: 80vw;
-    }
-    .homePage {
-        margin-left: 0;
-        padding: 15px;
-    }
-}

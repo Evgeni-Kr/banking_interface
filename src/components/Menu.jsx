@@ -12,6 +12,7 @@ export default function Menu() {
                 <UlElement text={menuItem[0]?.text} link={menuItem[0]?.link} svg={menuItem[0]?.svg}/>
                 <UlElement text={menuItem[1]?.text} link={menuItem[1]?.link} svg={menuItem[1]?.svg}/>
                 <UlElement text={menuItem[2]?.text} link={menuItem[2]?.link} svg={menuItem[2]?.svg}/>
+                <UlElement text={menuItem[3]?.text} link={menuItem[3]?.link} svg={menuItem[3]?.svg}/>
             </ul>
             <MenuFooter items={menuItem}/>
         </nav>
@@ -49,8 +50,8 @@ function MenuFooter({items}) {
     return (
         <footer>
             <ul className={"footer_menu"}>
-                <UlElement text={items[3]?.text} link={items[3]?.link} svg={menuItem[3]?.svg}/>
                 <UlElement text={items[4]?.text} link={items[4]?.link} svg={menuItem[4]?.svg}/>
+                <UlElement text={items[5]?.text} link={items[5]?.link} svg={menuItem[5]?.svg}/>
             </ul>
         </footer>
     );

@@ -1,9 +1,12 @@
 import data from "../assets/json/svg.json";
 
 //Получает svg из svg.json
-export default function AppIcon({ name, className="" }) {
+export default function AppIcon({
+                                    type,
+                                    className="",
+                                    tag=null } ) {
 
-    const item = data.income.find(icon => icon.type === name);
+    const item = data.svgs.find(icon => icon.type === type);
 
     if (!item) return null;
 
@@ -19,15 +22,17 @@ export default function AppIcon({ name, className="" }) {
             stroke="currentColor"
             strokeWidth="2"
         >
+            {tag}
             {paths.map((p, i) => (
                 <path key={i} d={p}/>
             ))}
+
         </svg>
     );
 }
 //получает имя из svg в svg.json
 export const getIconMeta = (name) => {
-    const item = data.income.find(icon => icon.type === name);
+    const item = data.svgs.find(icon => icon.type === name);
 
     if (!item) {
         return { displayName: "Неизвестно" };

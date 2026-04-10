@@ -1,16 +1,16 @@
-import "../assets/styles/home/balance.css"
-import "../assets/styles/home/income.css"
-import "../assets/styles/home/accounts.css"
-import "../assets/styles/home/transactions.css"
-import "../App.css"
-import {TransactionHistory} from "./Transaction";
-import AppIcon, { getIconMeta, ChangeInIncome } from "../components/AppIcon";
+import "../../assets/styles/home/balance.css"
+import "../../assets/styles/home/income.css"
+import "../../assets/styles/home/accounts.css"
+import "../../App.css"
+
+import Title from "../Title"
+import {TransactionHistory} from "../transaction/Transaction";
+import AppIcon, { getIconMeta, ChangeInIncome } from "../AppIcon";
 
 export default function Home() {
     return (
-        <div className={"homePage"}>
-            <h3>Добро пожаловать!</h3>
-            <h4><strong className={"page_type"}>Обзор ваших финансов</strong></h4>
+        <main className={"homePage"}>
+            <Title title={"Добро пожаловать"} subtitle={"Обзор ваших финансов"}/>
             <section className={"balance"}>
                 <Balance
                     className={"total_balance"}
@@ -41,7 +41,7 @@ export default function Home() {
             <section className={"last_transaction"}>
             <Transactions/>
             </section>
-        </div>
+        </main>
     );
 }
 

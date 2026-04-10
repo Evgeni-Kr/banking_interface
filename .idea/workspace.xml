@@ -4,13 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="Составлена структура главной страницы. Так же добавлены стили.">
-      <change afterPath="$PROJECT_DIR$/src/assets/json/transactionType.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/assets/styles/transaction/transaction.css" afterDir="false" />
+    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="Создана основа для транзакций">
+      <change afterPath="$PROJECT_DIR$/src/assets/styles/search.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/styles/title.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/styles/transaction/transactionCard.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Title.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/transaction/groupTransaction.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/translation/translations.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/translation/useTranslate.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logger/logger.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/assets/json/transactions.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/json/transactions.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Home.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Home.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/Transaction.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Transaction.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/App.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/context/LanguageContext.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/context/LanguageContext.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/json/svg.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/json/svg.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/json/transactionType.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/styles/home/income.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/styles/home/income.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/styles/home/transactions.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/styles/transaction/transaction.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/AppIcon.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/AppIcon.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Home.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/home/Home.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Menu.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Menu.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Transaction.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/transaction/Transaction.jsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +39,7 @@
       <list>
         <option value="tsconfig.json" />
         <option value="JSX File" />
+        <option value="JavaScript File" />
         <option value="CSS File" />
       </list>
     </option>
@@ -56,7 +74,7 @@
     &quot;Node.js.Menu.jsx.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/homePage&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/transaction&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;D:/Проекты/JAVA/spring обучение/bank/frontend/bank_interface&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
@@ -73,6 +91,8 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\components\transaction" />
+      <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\components\Home" />
       <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\assets\styles\Home" />
       <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\assets\json" />
       <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\assets" />
@@ -121,6 +141,13 @@
       <workItem from="1774423664555" duration="3500000" />
       <workItem from="1774526312869" duration="12907000" />
       <workItem from="1774595439814" duration="3871000" />
+      <workItem from="1774788873538" duration="5887000" />
+      <workItem from="1774861854643" duration="932000" />
+      <workItem from="1774875298721" duration="3813000" />
+      <workItem from="1775295116996" duration="3122000" />
+      <workItem from="1775389486736" duration="8108000" />
+      <workItem from="1775554839135" duration="534000" />
+      <workItem from="1775812812480" duration="1253000" />
     </task>
     <task id="LOCAL-00001" summary="Составлена структура главной страницы. Так же добавлены стили.">
       <option name="closed" value="true" />
@@ -150,6 +177,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Создано боковое меню для переключения между страницами" />
     <MESSAGE value="Составлена структура главной страницы. Так же добавлены стили." />
-    <option name="LAST_COMMIT_MESSAGE" value="Составлена структура главной страницы. Так же добавлены стили." />
+    <MESSAGE value="добавлен переводчик для транзакций(с англ на ру)" />
+    <option name="LAST_COMMIT_MESSAGE" value="добавлен переводчик для транзакций(с англ на ру)" />
   </component>
 </project>
