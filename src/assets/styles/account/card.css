@@ -1,0 +1,63 @@
+.account_cards {
+    display: grid;
+    grid-template-rows: auto auto;
+}
+
+.account_card {
+    background-color: #00aa45;
+    border-radius: 16px;
+    height: 25vh;
+    width: 30vw;
+    margin: 10px;
+    color: white;
+    padding: 15px;
+}
+
+.accounts {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.acc_icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.account_info {
+    display: flex;
+    flex-direction: column;
+}
+
+.acc_icon,
+.income_icon {
+    color: #ffffff;
+    background-color: rgb(248, 255, 255, 0.3);
+}
+
+.svg_icon {
+    height: 30px;
+    width: 30px;
+}
+
+.acc_icon {
+    height: 45px;
+    width: 45px;
+    border-radius: 8px;
+    padding: 7px;
+}
+
+.income_icon {
+    height: 25px;
+    width: 40px;
+    border-radius: 16px;
+}
+
+.income_svg {
+    height: 24px;
+}
+
+.acc_card_balance {
+    font-size: 28px;
+}

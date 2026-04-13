@@ -4,6 +4,7 @@ import './assets/context/LanguageContext'
 import Menu from "./components/Menu";
 import Home from "./components/home/Home"
 import Transactions from "./components/transaction/Transaction";
+import Account from "./components/account/Account";
 import {LanguageProvider} from "./assets/context/LanguageContext";
 
 function App() {
@@ -12,7 +13,8 @@ function App() {
             <div id={"program-component"}>
                 <Menu/>
                {/* <Home/>*/}
-                <Transactions/>
+                {/*<Transactions/>*/}
+                <Account/>
             </div>
         </LanguageProvider>
     );

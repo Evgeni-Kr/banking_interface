@@ -2,7 +2,7 @@ import {createContext, useContext, useState,} from "react";
 
 const LanguageContext = createContext("ru");
 
-export function LanguageProvider({children, language="en"}) {
+export function LanguageProvider({children, language="ru"}) {
     const [lang, setLang] = useState(language)
 
     const switchLang = (newLang) => setLang(newLang);

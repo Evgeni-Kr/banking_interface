@@ -44,14 +44,14 @@ export const getIconMeta = (name) => {
 };
 
 
-export function ChangeInIncome({income}) {
+export function ChangeInIncome({income, className}) {
     switch (true) {
         case (income > 0):
-            return;
+            return <AppIcon type={"trending-up"} className={className}/>;
         case (income === 0):
             return;
         case(income < 0):
-            return;
+            return <AppIcon type={"trending-down"} className={className}/>;
         default:
             return (<span>Нет данных</span>);
 

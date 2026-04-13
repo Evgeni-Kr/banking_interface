@@ -14,6 +14,13 @@ export const translations = {
                 EXPORT:"Экспорт"
 
             }
+        },
+        accounts:{
+            type:{
+                SAVINGS:"Сберегательный счёт",
+                CURRENT:"Основной счёт",
+                DEPOSIT:"Депозит"
+            }
         }
     },
     en: {
@@ -30,6 +37,13 @@ export const translations = {
                 FILTER:"Filter",
                 EXPORT:"Export"
 
+            }
+        },
+        accounts:{
+            type:{
+                SAVINGS:"Savings account",
+                CURRENT:"Main account",
+                DEPOSIT:"Deposit"
             }
         }
     }
