@@ -12,7 +12,7 @@ function App() {
         <LanguageProvider>
             <div id={"program-component"}>
                 <Menu/>
-               {/* <Home/>*/}
+                {/*<Home/>*/}
                 {/*<Transactions/>*/}
                 <Account/>
             </div>

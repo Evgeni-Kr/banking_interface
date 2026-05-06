@@ -1,7 +1,7 @@
 import Title from "../Title"
 import AccountCard from "./AccountCard";
-import "../../assets/styles/account/card.css"
-import "../../App.css"
+import AccountDetails from "./AccountDetails";
+
 export default function Account() {
 
     return(
@@ -11,7 +11,9 @@ export default function Account() {
             {accounts.map(acc =>
                 <AccountCard account={acc}/>)}
            </div>
-            <div className={"accounts_list"}></div>
+            <div className={"accounts_list"}>
+                <AccountDetails/>
+            </div>
         </main>
     )
 }

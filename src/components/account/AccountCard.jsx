@@ -1,7 +1,7 @@
 import AppIcon, {ChangeInIncome} from "../AppIcon";
 import {useTranslate} from "../translation/useTranslate";
 import {ACCOUNT_CONFIG} from "./AccountConfig";
-
+import "../../assets/styles/account/card.css"
 
 export default function AccountCard({account}) {
     const config = ACCOUNT_CONFIG[account.account_type] || ACCOUNT_CONFIG.CURRENT;
@@ -20,7 +20,7 @@ export default function AccountCard({account}) {
                 </div>
             </div>
             <div className={"account_info"}>
-                <span>{t(`accounts.type.${account.account_type}`)}</span>
+                <span className={"account_type"}>{t(`accounts.type.${account.account_type}`)}</span>
                 <span className={"acc_card_balance"}>{account.balance + " " + account.currency}</span>
             </div>
         </div>

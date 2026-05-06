@@ -1,0 +1,34 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 0 0 16px 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    border: 1px solid #e0e0e0;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+th {
+    background: rgba(0,0,0,0.05);
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background: rgba(0,0,0,0.03);
+}
+
+caption {
+    padding: 15px;
+    background: white; /* Pure white */
+    font-weight: bold;
+    font-size: 18px;
+    color: #333; /* Ensures readability */
+}
