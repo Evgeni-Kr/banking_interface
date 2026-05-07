@@ -4,10 +4,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="добавлен и стилизован AccountDetails.jsx для вывода всех счетов.">
+    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="Разрабатывается TransferPage.jsx">
+      <change afterPath="$PROJECT_DIR$/src/assets/styles/settings/settings.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/settings/Settings.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/transfer/LeftBar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/transfer/RightBar.jsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/json/menuElemens.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/json/menuElemens.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/styles/menu.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/styles/menu.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/styles/title.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/styles/title.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/styles/transfer/transfer.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/styles/transfer/transfer.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Menu.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Menu.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Title.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Title.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/TransferPage.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/transfer/TransferPage.jsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,35 +59,35 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;JavaScript Debug.Debug Application.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.App.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.Menu.jsx.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Проекты/JAVA/spring обучение/bank/frontend/bank_interface&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;npm.npm start.executor&quot;: &quot;Run&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;D:\\Программирование\\Intellij IDEA Ultimate\\IntelliJ IDEA 2024.3.4.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.Debug Application.executor": "Run",
+    "Node.js.App.js.executor": "Run",
+    "Node.js.Menu.jsx.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "feature/transfer",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Проекты/JAVA/spring обучение/bank/frontend/bank_interface",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "node",
+    "nodejs_package_manager_path": "npm",
+    "npm.npm start.executor": "Run",
+    "ts.external.directory.path": "D:\\Программирование\\Intellij IDEA Ultimate\\IntelliJ IDEA 2024.3.4.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\components\transfer" />
       <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\components\account" />
       <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\components\transaction" />
       <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\components\Home" />
       <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\assets\styles\Home" />
-      <recent name="D:\Проекты\JAVA\spring обучение\bank\frontend\bank_interface\src\assets\json" />
     </key>
   </component>
   <component name="RunManager" selected="npm.npm start">
@@ -133,7 +145,7 @@
       <workItem from="1776069736206" duration="5049000" />
       <workItem from="1776324007122" duration="858000" />
       <workItem from="1777035093671" duration="203000" />
-      <workItem from="1778154682601" duration="1106000" />
+      <workItem from="1778154682601" duration="5522000" />
     </task>
     <task id="LOCAL-00001" summary="Составлена структура главной страницы. Так же добавлены стили.">
       <option name="closed" value="true" />
@@ -151,7 +163,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776070470524</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Разрабатывается TransferPage.jsx">
+      <option name="closed" value="true" />
+      <created>1778157637156</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1778157637156</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -173,6 +193,7 @@
     <MESSAGE value="Составлена структура главной страницы. Так же добавлены стили." />
     <MESSAGE value="добавлен переводчик для транзакций(с англ на ру)" />
     <MESSAGE value="добавлен и стилизован AccountCard для вывода всех счетов." />
-    <option name="LAST_COMMIT_MESSAGE" value="добавлен и стилизован AccountCard для вывода всех счетов." />
+    <MESSAGE value="Разрабатывается TransferPage.jsx" />
+    <option name="LAST_COMMIT_MESSAGE" value="Разрабатывается TransferPage.jsx" />
   </component>
 </project>

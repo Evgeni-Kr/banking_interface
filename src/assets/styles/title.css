@@ -1,12 +1,19 @@
-h3 {
-    font-size: 28px;
-    font-weight: 500;
-    color: #333;
+.page_title {
+    padding: 0 0 2px 0;
 }
-.page_type {
-    font-weight: 600;
+
+/* Переводы */
+.page_title_main {
+    font-size: 34px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
 }
-h4 {
+
+/* Отправляйте и получайте деньги */
+.page_title_sub {
+    margin-top: 6px;
     font-size: 18px;
-    color: #555;
+    color: #6b7280;
+    font-weight: 400;
 }

@@ -1,134 +1,214 @@
+/* ===== MENU ===== */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
 
-svg {
-    width: 40px;
-    height: 40px;
-    display: block;
+:root {
+    --primary: #2957ff;
+    --primary-light: #eef3ff;
+
+    --text: #1f2937;
+    --text-light: #6b7280;
+
+    --border: #e5e7eb;
+    --hover: #f3f4f6;
+
+    --bg: #ffffff;
 }
+
+body {
+    font-family: Inter, sans-serif;
+    background: #f5f7fb;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
 
 nav.menu {
-    position: fixed; /* вместо absolute */
+    position: fixed;
+
     top: 0;
     left: 0;
+
+    width: 315px;
     height: 100vh;
-    width: 300px;
-    display: grid;
-    grid-template-rows: 15% 65% 20%;
-    border-right: 1px solid #e0e0e0;
-    background-color: white;
+
+    background: var(--bg);
+
+    border-right: 1px solid var(--border);
+
+    display: flex;
+    flex-direction: column;
+
     z-index: 100;
 }
+
+/* =========================
+   HEADER
+========================= */
+
+header.menu_header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 28px 24px;
+
+    border-bottom: 1px solid var(--border);
+}
+
 img.logo {
-    width: 90px;
-    height: 90px;
+    width: 62px;
+    height: 62px;
+
+    padding: 12px;
+
+    border-radius: 18px;
+
+    background: linear-gradient(
+            135deg,
+            #3366ff,
+            #1d4ed8
+    );
+
     object-fit: contain;
 }
 
-ul {
-    list-style: none;
+div.slogan {
     display: flex;
     flex-direction: column;
-    width: 100%;
-}
-
-ul.page_list {
-    padding: 10px 0;
-    margin: 20px;
-    width: calc(100% - 40px);
-}
-
-li {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    padding: 12px 20px;
-    margin: 4px 10px;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-li:hover {
-    background-color: #f5f5f5;
-}
-
-header.menu_header {
-    display: grid;
-    padding: 20px;
-    grid-template-columns: 40% 60%;
-    align-items: center;
-    border-bottom: 1px solid #e0e0e0;
-    gap: 10px;
-}
-
-h2.motto {
-    color: #666;
-    font-weight: 400;
-    font-family: sans-serif;
-    font-size: 14px;
-    line-height: 1.4;
-}
-
-div.slogan {
-    display: grid;
-    max-width: 100%;
-    gap: 5px;
 }
 
 h1.bank_name {
-    font-family: sans-serif;
     font-size: 24px;
-    font-weight: 600;
-    color: #333;
-    margin: 0;
+    font-weight: 700;
+    color: #111827;
 }
 
-footer {
+h2.motto {
+    font-size: 16px;
+    font-weight: 400;
 
-    border-top: 1px solid #e0e0e0;
+    color: var(--text-light);
+
+    margin-top: 4px;
+}
+
+/* =========================
+   MAIN MENU
+========================= */
+
+ul {
+    list-style: none;
+}
+
+ul.page_list {
+    padding: 20px 16px;
+
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    background-color: #fafafa;
+
+    gap: 8px;
+
+    flex: 1;
+}
+
+/* =========================
+   ITEM
+========================= */
+
+li {
+    width: 100%;
+}
+
+li a {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    text-decoration: none;
+
+    color: var(--text);
+
+    padding: 18px 20px;
+
+    border-radius: 18px;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    transition:
+            background .2s ease,
+            color .2s ease,
+            transform .15s ease;
+}
+
+li a:hover {
+    background: var(--hover);
+}
+
+li a.active {
+    background: var(--primary-light);
+
+    color: var(--primary);
+
+    font-weight: 600;
+}
+
+/* =========================
+   ICONS
+========================= */
+
+svg {
+    width: 26px;
+    height: 26px;
+
+    flex-shrink: 0;
+}
+
+svg path {
+    fill: currentColor;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    border-top: 1px solid var(--border);
+
+    padding: 18px 16px 28px;
 }
 
 .footer_menu {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: 10px;
-    width: 100%;
-    padding-left: 10px;
+
+    gap: 8px;
 }
 
-.footer_menu a {
-    color: #666;
-    text-decoration: none;
-    padding: 8px 0;
-    transition: color 0.2s ease;
-    width: 100%;
-}
+/* =========================
+   MOBILE
+========================= */
 
-.footer_menu a:hover {
-    color: #333;
-}
-
-.footer_menu a {
-    padding-left: 10px;
-    padding-right: 10px;
-}
 @media (max-width: 768px) {
+
     nav.menu {
-        position: absolute;
-        width: 80vw;
+        width: 280px;
     }
-    .homePage {
-        margin-left: 0;
+
+    h1.bank_name {
+        font-size: 22px;
+    }
+
+    li a {
+        font-size: 17px;
+        padding: 16px 18px;
     }
 }
