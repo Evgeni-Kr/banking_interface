@@ -4,14 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="добавлен и стилизован AccountCard для вывода всех счетов.">
-      <change afterPath="$PROJECT_DIR$/src/assets/styles/account/details.css" afterDir="false" />
+    <list default="true" id="e77e509a-e2c6-40b8-94af-2dddd82f2ec6" name="Changes" comment="добавлен и стилизован AccountDetails.jsx для вывода всех счетов.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/assets/styles/account/card.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/styles/account/card.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/account/Account.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/account/Account.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/account/AccountCard.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/account/AccountCard.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/account/AccountDetails.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/account/AccountDetails.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,7 +54,7 @@
     &quot;Node.js.Menu.jsx.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/account&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;D:/Проекты/JAVA/spring обучение/bank/frontend/bank_interface&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
@@ -137,6 +133,7 @@
       <workItem from="1776069736206" duration="5049000" />
       <workItem from="1776324007122" duration="858000" />
       <workItem from="1777035093671" duration="203000" />
+      <workItem from="1778154682601" duration="1106000" />
     </task>
     <task id="LOCAL-00001" summary="Составлена структура главной страницы. Так же добавлены стили.">
       <option name="closed" value="true" />
